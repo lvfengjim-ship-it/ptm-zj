@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-11-28T04:15:08
+// 生成时间: 2026-11-29T03:17:06
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "d89c0d4de46b5553",
+    "title": "锂离子电池全生命周期的防火保护",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "Hazard Control Technologies",
+    "duration": "55:21",
+    "date": "2026-11-29",
+    "summary": "视频围绕锂离子电池从生产、使用到回收的全生命周期，介绍各阶段火灾风险特征与防护策略，重点讲解专用灭火剂及抑制热失控的技术方案，为电池制造与储能场景的防火设计提供参考。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=6UqheiPg1lU"
+  },
   {
     "id": "1e81e50585f13ce6",
     "title": "耐用的钙钛矿太阳能电池 | 太阳能效率、稳定性与下一代能源 | Uplatz",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "土耳其阿库尤核电站总投资约250亿美元，由俄罗斯国家原子能公司采用BOO模式承建，规划4台VVER-1200机组，总装机480万千瓦。项目涵盖建设、运营与电力销售，是土俄能源合作标志性工程。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=Ws-YNxTdZJQ"
-  },
-  {
-    "id": "ced09eb5159632d2",
-    "title": "固态电池为何仍未取代锂离子电池",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "FomoTech",
-    "duration": "3:43",
-    "date": "2026-11-06",
-    "summary": "视频剖析固态电池商业化迟滞的核心原因：固-固界面阻抗高、锂枝晶穿透、材料与制造成本高、量产工艺不成熟。尽管能量密度与安全性优势明确，规模化替代液态锂电仍需材料与工艺突破。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=d3v3--BtAdQ"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-11-28T04:15:08' }
+export const generatedMeta = { updatedAt: '2026-11-29T03:17:06' }
