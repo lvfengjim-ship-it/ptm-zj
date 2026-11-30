@@ -1,8 +1,32 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-11-29T03:17:06
+// 生成时间: 2026-11-30T03:42:38
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "b96c82ba1327c985",
+    "title": "电池储能系统（BESS）消防安全、有毒气体与噪声问答",
+    "category": "储能",
+    "region": "海外",
+    "source": "EticaAG",
+    "duration": "4:43",
+    "date": "2026-11-30",
+    "summary": "EticaAG 以问答形式讨论电池储能系统（BESS）的消防安全、有毒气体释放与噪声问题，涉及热失控风险、气体监测与噪声控制等要点，面向储能项目安全设计与运维。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=ftIhCNPR0_8"
+  },
+  {
+    "id": "d503d598b0aefa14",
+    "title": "固态电池被抢先达到500 Wh/kg，揭秘实现路径",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "The Electric Viking",
+    "duration": "4:30",
+    "date": "2026-11-30",
+    "summary": "该视频讨论某技术路线在固态电池之前实现500 Wh/kg能量密度，分析其材料体系与工程化路径，对比固态电池进展，指出对高比能动力电池竞争格局的影响。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=53GIoFkHnww"
+  },
   {
     "id": "d89c0d4de46b5553",
     "title": "锂离子电池全生命周期的防火保护",
@@ -338,31 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "HyperStrong 的 HyperBlock III 储能系统完成大规模火灾测试，验证其在热失控等极端工况下的防火安全性能，为储能电站安全设计与合规认证提供参考。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=vlSS9Jj4aU0"
-  },
-  {
-    "id": "3c198379ef26768b",
-    "title": "月球核电站土木工程与场地准备",
-    "category": "核能",
-    "region": "海外",
-    "source": "Exploration Architecture",
-    "duration": "2:43",
-    "date": "2026-11-07",
-    "summary": "该视频介绍月球核电站的土木工程与场地准备方案，涵盖选址、地基处理、防护结构及模块化建造等要点，探讨在月面极端环境下建设核电源的工程可行性与施工路径。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=-78XeNlFaxY"
-  },
-  {
-    "id": "48b6f92bf3b6eb76",
-    "title": "土耳其耗资250亿美元的核能超级工程，由俄罗斯承建",
-    "category": "核能",
-    "region": "海外",
-    "source": "The B1M",
-    "duration": "14:07",
-    "date": "2026-11-06",
-    "summary": "土耳其阿库尤核电站总投资约250亿美元，由俄罗斯国家原子能公司采用BOO模式承建，规划4台VVER-1200机组，总装机480万千瓦。项目涵盖建设、运营与电力销售，是土俄能源合作标志性工程。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=Ws-YNxTdZJQ"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-11-29T03:17:06' }
+export const generatedMeta = { updatedAt: '2026-11-30T03:42:38' }
