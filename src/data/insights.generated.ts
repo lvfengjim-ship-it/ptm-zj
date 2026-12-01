@@ -1,5 +1,5 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-11-30T03:42:38
+// 生成时间: 2026-12-01T11:12:40
 import type { TechInsight } from './insights'
 
 export const generatedInsights: TechInsight[] = [
@@ -176,4 +176,4 @@ export const generatedInsights: TechInsight[] = [
   }
 ]
 
-export const insightsMeta = { updatedAt: '2026-11-30T03:42:38' }
+export const insightsMeta = { updatedAt: '2026-12-01T11:12:40' }
