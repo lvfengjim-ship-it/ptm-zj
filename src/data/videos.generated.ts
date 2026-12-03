@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-02T17:51:26
+// 生成时间: 2026-12-03T21:49:31
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "255770aa660fa7df",
+    "title": "更轻、更长、更强：复合材料风电叶片的发展历程",
+    "category": "风电",
+    "region": "海外",
+    "source": "MetaT",
+    "duration": "7:59",
+    "date": "2026-12-03",
+    "summary": "视频梳理复合材料风电叶片的技术演进，重点介绍玻璃纤维与碳纤维在叶片中的应用，以及铺层设计、真空灌注和结构优化如何推动叶片向更长、更轻、更强发展，并提升疲劳寿命与发电效率。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=UyoiVxj9gcI"
+  },
   {
     "id": "b96c82ba1327c985",
     "title": "电池储能系统（BESS）消防安全、有毒气体与噪声问答",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "该视频记录遥控飞机用太阳能电池板的封装过程，展示将光伏电池嵌入轻质透明封装材料以保护电池并兼顾气动外形，涉及层压工艺与重量控制，为超轻光伏组件在航空模型上的应用提供实践参考。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=KUU4UvGU8N0"
-  },
-  {
-    "id": "73221e5c6d86fa9b",
-    "title": "HyperBlock III 储能系统成功通过大规模火灾测试",
-    "category": "储能",
-    "region": "海外",
-    "source": "HyperStrong",
-    "duration": "1:10",
-    "date": "2026-11-08",
-    "summary": "HyperStrong 的 HyperBlock III 储能系统完成大规模火灾测试，验证其在热失控等极端工况下的防火安全性能，为储能电站安全设计与合规认证提供参考。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=vlSS9Jj4aU0"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-02T17:51:26' }
+export const generatedMeta = { updatedAt: '2026-12-03T21:49:31' }
