@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-03T21:49:31
+// 生成时间: 2026-12-04T11:16:58
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "a9435d1354d8d711",
+    "title": "固态电池技术详解｜工作原理",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "WHEELSPIN",
+    "duration": "1:45",
+    "date": "2026-12-04",
+    "summary": "视频系统讲解固态电池工作原理，以固态电解质替代液态电解液，解析离子传导机制、材料体系与界面接触等关键技术要点，并对比传统锂离子电池在能量密度与安全性上的差异。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=NLRidHrwVCw"
+  },
   {
     "id": "255770aa660fa7df",
     "title": "更轻、更长、更强：复合材料风电叶片的发展历程",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "中国投运全球最大太阳能制氢储能电站，整合光伏发电与电解水制氢，实现可再生能源消纳与跨时段储能，为绿氢规模化生产和电网调峰提供工程示范。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=K4gm9lEprMw"
-  },
-  {
-    "id": "b3bc2e4800a0c589",
-    "title": "[制作日志] 用于遥控飞机的太阳能电池板封装",
-    "category": "光伏",
-    "region": "海外",
-    "source": "Solar Glider Project",
-    "duration": "8:14",
-    "date": "2026-11-08",
-    "summary": "该视频记录遥控飞机用太阳能电池板的封装过程，展示将光伏电池嵌入轻质透明封装材料以保护电池并兼顾气动外形，涉及层压工艺与重量控制，为超轻光伏组件在航空模型上的应用提供实践参考。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=KUU4UvGU8N0"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-03T21:49:31' }
+export const generatedMeta = { updatedAt: '2026-12-04T11:16:58' }
