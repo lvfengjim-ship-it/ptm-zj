@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-04T11:16:58
+// 生成时间: 2026-12-05T03:50:00
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "8bc00c4c732795fb",
+    "title": "这种钍基核反应堆运行成本可能低于煤炭？",
+    "category": "核能",
+    "region": "海外",
+    "source": "Dr Ben Miles",
+    "duration": "28:27",
+    "date": "2026-12-05",
+    "summary": "视频探讨钍基核反应堆技术路线，分析其燃料成本与运行经济性，讨论是否具备低于煤炭发电成本的潜力，并涉及钍燃料循环与反应堆设计要点。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=f-0Vs3D2a9g"
+  },
   {
     "id": "a9435d1354d8d711",
     "title": "固态电池技术详解｜工作原理",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "ORR Protection 讲解数据中心锂离子电池的火灾风险与防护要点，涵盖热失控机理、早期探测、灭火系统选型及与NFPA标准的合规设计，为数据中心储能安全提供工程参考。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=C3m6Md4WBVg"
-  },
-  {
-    "id": "8b9d5c7c0d227117",
-    "title": "中国刚刚启用了全球最大的太阳能-氢能储能电站",
-    "category": "氢能",
-    "region": "海外",
-    "source": "Interesting Engineering Explains",
-    "duration": "8:01",
-    "date": "2026-11-08",
-    "summary": "中国投运全球最大太阳能制氢储能电站，整合光伏发电与电解水制氢，实现可再生能源消纳与跨时段储能，为绿氢规模化生产和电网调峰提供工程示范。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=K4gm9lEprMw"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-04T11:16:58' }
+export const generatedMeta = { updatedAt: '2026-12-05T03:50:00' }
