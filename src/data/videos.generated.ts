@@ -1,8 +1,32 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-05T03:50:00
+// 生成时间: 2026-12-06T03:29:38
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "4a7a4d42d5b0f420",
+    "title": "锂离子电池火灾3秒内扑灭",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "CellBlock FCS",
+    "duration": "0:55",
+    "date": "2026-12-06",
+    "summary": "CellBlock FCS展示锂离子电池火灾抑制方案，可在3秒内快速扑灭电池热失控引发的火灾，面向动力电池及储能场景的安全防护需求，强调快速响应与抑制效果。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=zMdUk9XxCW4"
+  },
+  {
+    "id": "5d9917f0f7d33ad6",
+    "title": "面向规范官员的电池储能培训 06.18.26",
+    "category": "储能",
+    "region": "海外",
+    "source": "NYSERDA",
+    "duration": "122:12",
+    "date": "2026-12-06",
+    "summary": "纽约州能源研究与发展局面向建筑与消防规范官员开展电池储能系统培训，内容涵盖电化学储能技术基础、系统构成、并网与安装要求及安全规范，帮助监管人员理解储能项目的审查要点与合规流程。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=tnAqv6QlEK4"
+  },
   {
     "id": "8bc00c4c732795fb",
     "title": "这种钍基核反应堆运行成本可能低于煤炭？",
@@ -338,31 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "该视频从地缘政治与能源安全角度分析美国军事行动的动因，涉及石油、关键矿产与储能供应链的争夺，但未涉及具体新材料技术细节。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=0HIiKwuVH34"
-  },
-  {
-    "id": "c4454e91fecc773b",
-    "title": "太阳能电池是如何制造的，以及如何在家制作光伏板",
-    "category": "光伏",
-    "region": "海外",
-    "source": "RLXT Corp",
-    "duration": "10:01",
-    "date": "2026-11-09",
-    "summary": "视频讲解太阳能电池的制造流程，从硅片清洗、制绒、扩散、镀膜到电极印刷与烧结，并演示如何在家组装光伏板，适合从业者了解工艺要点。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=fJgxjDyJscw"
-  },
-  {
-    "id": "043e65bb0076c471",
-    "title": "数据中心锂离子电池的消防安全",
-    "category": "储能",
-    "region": "海外",
-    "source": "ORR Protection",
-    "duration": "39:10",
-    "date": "2026-11-09",
-    "summary": "ORR Protection 讲解数据中心锂离子电池的火灾风险与防护要点，涵盖热失控机理、早期探测、灭火系统选型及与NFPA标准的合规设计，为数据中心储能安全提供工程参考。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=C3m6Md4WBVg"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-05T03:50:00' }
+export const generatedMeta = { updatedAt: '2026-12-06T03:29:38' }
