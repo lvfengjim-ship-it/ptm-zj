@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-06T03:29:38
+// 生成时间: 2026-12-07T03:48:11
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "e6db8eab28560415",
+    "title": "为什么固态电池仍未装进你的电动车——以及一家试图解决这一问题的美国初创公司",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "The Electric Viking",
+    "duration": "3:56",
+    "date": "2026-12-07",
+    "summary": "视频探讨固态电池迟迟未大规模装车的技术瓶颈，包括界面阻抗、循环寿命与量产工艺难题，并介绍一家美国初创公司针对上述问题提出的材料与制造方案，评估其商业化前景。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=8g3F1tLE-WA"
+  },
   {
     "id": "4a7a4d42d5b0f420",
     "title": "锂离子电池火灾3秒内扑灭",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频介绍美国核聚变领域最新里程碑进展，聚焦聚变点火或等离子体约束等关键技术突破，分析其对商业化发电路径的意义，面向核能从业者梳理技术要点与工程挑战。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=Z1AJN1GjfIc"
-  },
-  {
-    "id": "98bf898518c03cf2",
-    "title": "美国不断参战的真正原因",
-    "category": "储能",
-    "region": "海外",
-    "source": "Maxinomics",
-    "duration": "31:25",
-    "date": "2026-11-09",
-    "summary": "该视频从地缘政治与能源安全角度分析美国军事行动的动因，涉及石油、关键矿产与储能供应链的争夺，但未涉及具体新材料技术细节。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=0HIiKwuVH34"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-06T03:29:38' }
+export const generatedMeta = { updatedAt: '2026-12-07T03:48:11' }
