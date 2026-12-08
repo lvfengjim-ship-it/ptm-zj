@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-07T03:48:11
+// 生成时间: 2026-12-08T07:53:00
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "ec6de97e8f600fbe",
+    "title": "电池储能系统：规范、标准、安全与风险",
+    "category": "储能",
+    "region": "海外",
+    "source": "Sustainable Energy Action Committee",
+    "duration": "227:23",
+    "date": "2026-12-08",
+    "summary": "系统梳理电池储能系统的相关规范与标准，重点讨论安全要求与风险管控，涵盖设计、安装及运维环节的合规要点，为储能项目从业者提供标准参考。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=aOjpt0o-fH0"
+  },
   {
     "id": "e6db8eab28560415",
     "title": "为什么固态电池仍未装进你的电动车——以及一家试图解决这一问题的美国初创公司",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频讨论家用储能电池因安全规范被限制安装在住宅特定区域，涉及消防与建筑法规对锂电池热失控风险的应对，提示安装位置合规性成为户用储能设计的关键约束。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=F6qig7-iVYY"
-  },
-  {
-    "id": "b7474db12bdff7fd",
-    "title": "美国核聚变突破刚刚达到惊人的新里程碑！",
-    "category": "核能",
-    "region": "海外",
-    "source": "Future Files",
-    "duration": "32:09",
-    "date": "2026-11-09",
-    "summary": "视频介绍美国核聚变领域最新里程碑进展，聚焦聚变点火或等离子体约束等关键技术突破，分析其对商业化发电路径的意义，面向核能从业者梳理技术要点与工程挑战。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=Z1AJN1GjfIc"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-07T03:48:11' }
+export const generatedMeta = { updatedAt: '2026-12-08T07:53:00' }
