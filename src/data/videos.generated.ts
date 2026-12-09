@@ -1,8 +1,32 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-08T07:53:00
+// 生成时间: 2026-12-09T07:09:26
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "42d612a8f22c7b37",
+    "title": "20米风电叶片半壳：仅4.7%碳纤维+25米轨道AFP-X与芯材拾放（AddPly）",
+    "category": "风电",
+    "region": "海外",
+    "source": "ADDCOMPOSITES",
+    "duration": "2:06",
+    "date": "2026-12-09",
+    "summary": "展示20米风电叶片半壳制造：碳纤维用量仅4.7%，采用25米轨道AFP-X自动铺放及AddPly芯材拾放工艺，体现大型叶片低成本的自动化成型方案。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=smu36a-SZuI"
+  },
+  {
+    "id": "0384629e509fcd26",
+    "title": "350 Wh/kg固态电池将用于续航1010公里电动轿车——何时到来？",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "The Electric Viking",
+    "duration": "4:36",
+    "date": "2026-12-09",
+    "summary": "视频讨论350 Wh/kg固态电池搭载于续航1010公里电动轿车的进展，分析其能量密度优势、量产时间表及对电动车续航的潜在影响。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=eYsAc-CoTdo"
+  },
   {
     "id": "ec6de97e8f600fbe",
     "title": "电池储能系统：规范、标准、安全与风险",
@@ -338,31 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频解析核电站燃料核心：二氧化铀芯块经烧结、装入锆合金包壳制成燃料棒，再组装成燃料组件。通过铀-235裂变链式反应释放热能，加热一回路水产生蒸汽驱动汽轮机发电，展示核燃料能量密度与燃料循环关键环节。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=fVZGd8w6jNs"
-  },
-  {
-    "id": "282bc83b82cc6787",
-    "title": "Angelo Zandona 解析 BESS 消防安全与 UL 9540A 测试",
-    "category": "储能",
-    "region": "海外",
-    "source": "Angelo Zandona",
-    "duration": "2:20",
-    "date": "2026-11-13",
-    "summary": "Angelo Zandona 系统讲解电池储能系统（BESS）消防安全要点，重点介绍 UL 9540A 热失控扩散测试的层级方法、触发条件与判定标准，并说明测试结果如何支撑储能电站的防火设计与合规认证。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=HZK1hpz11EE"
-  },
-  {
-    "id": "c303e117e92f0ef6",
-    "title": "家用电池现已被禁止安装在这些房屋区域（原因如下）",
-    "category": "储能",
-    "region": "海外",
-    "source": "Cal Watts",
-    "duration": "22:36",
-    "date": "2026-11-12",
-    "summary": "视频讨论家用储能电池因安全规范被限制安装在住宅特定区域，涉及消防与建筑法规对锂电池热失控风险的应对，提示安装位置合规性成为户用储能设计的关键约束。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=F6qig7-iVYY"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-08T07:53:00' }
+export const generatedMeta = { updatedAt: '2026-12-09T07:09:26' }
