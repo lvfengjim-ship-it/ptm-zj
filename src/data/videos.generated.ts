@@ -1,8 +1,32 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-09T07:09:26
+// 生成时间: 2026-12-10T10:49:51
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "f97ab16684122ffe",
+    "title": "风力涡轮机叶片回收 | 从废弃叶片到新型建筑材料",
+    "category": "风电",
+    "region": "海外",
+    "source": "ZA ECOTECH",
+    "duration": "0:44",
+    "date": "2026-12-10",
+    "summary": "视频介绍废弃风电叶片回收转化为新型建筑材料的技术路径，重点展示叶片复合材料破碎、处理及再加工为建筑板材的工艺，为风电叶片退役潮提供资源化利用方案。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=ICvkumjPr8U"
+  },
+  {
+    "id": "e25768afd1b327bd",
+    "title": "天合储能大规模火灾测试",
+    "category": "储能",
+    "region": "海外",
+    "source": "Trina Storage",
+    "duration": "3:12",
+    "date": "2026-12-10",
+    "summary": "天合储能发布大规模火灾测试视频，展示其储能系统在整柜级火烧条件下的安全表现，验证热失控防护与防火隔离设计，为储能电站安全合规提供实测依据。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=j_vw-rKLEFI"
+  },
   {
     "id": "42d612a8f22c7b37",
     "title": "20米风电叶片半壳：仅4.7%碳纤维+25米轨道AFP-X与芯材拾放（AddPly）",
@@ -338,31 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "晶科储能欧洲发布大规模火烧测试视频，依据UL 9540A标准验证电池储能系统热失控蔓延与防火性能，展示系统级安全设计及消防抑制效果，为储能电站安全合规提供实证参考。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=R36jy9xbgN0"
-  },
-  {
-    "id": "199c0168d8ea5a54",
-    "title": "为什么固态电池被视为电动汽车的未来？",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "History of Simple Things",
-    "duration": "8:25",
-    "date": "2026-11-15",
-    "summary": "视频解析固态电池以固态电解质替代液态电解液，提升能量密度与安全性，并探讨界面阻抗、材料成本及量产工艺等工程化瓶颈，评估其在电动汽车领域的商业化前景。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=jnUZph9isXQ"
-  },
-  {
-    "id": "4c5463e07c7665e9",
-    "title": "一颗微小的铀芯块如何驱动核电站",
-    "category": "核能",
-    "region": "海外",
-    "source": "Chronos Grid",
-    "duration": "14:52",
-    "date": "2026-11-13",
-    "summary": "视频解析核电站燃料核心：二氧化铀芯块经烧结、装入锆合金包壳制成燃料棒，再组装成燃料组件。通过铀-235裂变链式反应释放热能，加热一回路水产生蒸汽驱动汽轮机发电，展示核燃料能量密度与燃料循环关键环节。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=fVZGd8w6jNs"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-09T07:09:26' }
+export const generatedMeta = { updatedAt: '2026-12-10T10:49:51' }
