@@ -1,8 +1,32 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-10T10:49:51
+// 生成时间: 2026-12-11T11:47:23
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "4c2857a44bf62ffa",
+    "title": "SWANCOR 2503-B 复合材料制造树脂 | FRP与风电叶片材料",
+    "category": "风电",
+    "region": "海外",
+    "source": "Thousands Technology Co., Ltd.",
+    "duration": "0:36",
+    "date": "2026-12-11",
+    "summary": "介绍上纬SWANCOR 2503-B树脂在复合材料制造中的应用，适用于FRP及风电叶片成型，具备良好的工艺适应性与力学性能，满足大型叶片真空灌注等制造需求。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=M5PssQhmSmk"
+  },
+  {
+    "id": "40559716429c1acf",
+    "title": "大规模火灾测试：展示SK On GRIDON储能系统安全性",
+    "category": "储能",
+    "region": "海外",
+    "source": "SK On-air(온에어)",
+    "duration": "6:14",
+    "date": "2026-12-11",
+    "summary": "SK On发布GRIDON储能系统大规模火灾测试视频，通过整柜级燃烧验证电芯热失控蔓延抑制与消防设计有效性，展示其在电网侧储能场景的安全防护能力。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=iiMLKCty5jQ"
+  },
   {
     "id": "f97ab16684122ffe",
     "title": "风力涡轮机叶片回收 | 从废弃叶片到新型建筑材料",
@@ -338,31 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频介绍美国新型核反应堆技术，探讨其替代燃煤发电的潜力。内容涉及反应堆设计、发电能力及与煤电的经济性对比，分析核能作为基荷电源在能源转型中的角色，面向关注先进核能技术路线的从业者。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=hXUuiNufthk"
-  },
-  {
-    "id": "bd2bad5bc428614d",
-    "title": "风力发电机叶片是如何制造的｜走进巨型工厂",
-    "category": "风电",
-    "region": "海外",
-    "source": "Factory World",
-    "duration": "5:01",
-    "date": "2026-11-16",
-    "summary": "视频深入风力发电机叶片制造工厂，展示从玻璃纤维/碳纤维铺层、树脂灌注成型到打磨涂装与质量检测的完整工艺流程，呈现大型叶片模具、真空灌注及结构粘接等关键技术环节。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=MBzlR8KBZKE"
-  },
-  {
-    "id": "bc56c6d72f22616d",
-    "title": "晶科储能大规模火烧测试 | UL 9540A | 电池储能安全",
-    "category": "储能",
-    "region": "海外",
-    "source": "Jinko ESS Europe ",
-    "duration": "2:04",
-    "date": "2026-11-15",
-    "summary": "晶科储能欧洲发布大规模火烧测试视频，依据UL 9540A标准验证电池储能系统热失控蔓延与防火性能，展示系统级安全设计及消防抑制效果，为储能电站安全合规提供实证参考。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=R36jy9xbgN0"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-10T10:49:51' }
+export const generatedMeta = { updatedAt: '2026-12-11T11:47:23' }
