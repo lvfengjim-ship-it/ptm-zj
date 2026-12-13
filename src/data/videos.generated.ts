@@ -1,8 +1,32 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-12T11:58:57
+// 生成时间: 2026-12-13T09:46:49
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "11cd6f047f02811d",
+    "title": "FSSA网络研讨会：NFPA 855固定式储能系统安装标准（2023年4月）",
+    "category": "储能",
+    "region": "海外",
+    "source": "Fire Suppression Systems Association",
+    "duration": "71:11",
+    "date": "2026-12-13",
+    "summary": "FSSA网络研讨会解读NFPA 855固定式储能系统安装标准2023年4月版，涵盖系统布局、防火分隔、灭火与探测、通风及应急响应要求，为储能项目设计与合规提供依据。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=rlpnl8w1oDQ"
+  },
+  {
+    "id": "02c84892cb044e48",
+    "title": "以NFPA 18A为优先的锂离子电池火灾防护",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "Hazard Control Technologies",
+    "duration": "78:44",
+    "date": "2026-12-13",
+    "summary": "视频介绍Hazard Control Technologies依据NFPA 18A标准，讲解锂离子电池火灾的防护与应急处置要点，强调采用专用灭火剂和规范流程应对热失控风险，为储能及电池设施消防设计提供参考。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=zcy2_0cYICA"
+  },
   {
     "id": "4c2857a44bf62ffa",
     "title": "SWANCOR 2503-B 复合材料制造树脂 | FRP与风电叶片材料",
@@ -338,31 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频从工厂制造视角拆解固态电池：对比硫化物、氧化物、聚合物路线的工艺难点，分析材料成本、界面阻抗与安全边界，并说明量产所需的干法电极、叠片与封装方法。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=ASLm2MKkIOY"
-  },
-  {
-    "id": "e417bfd71532e665",
-    "title": "QuantumScape发布5分钟固态电池，无需压紧压力",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "The Electric Viking",
-    "duration": "3:56",
-    "date": "2026-11-17",
-    "summary": "QuantumScape公布固态电池新进展，称可在5分钟内完成充电，且无需传统陶瓷隔膜所需的压紧压力，降低系统集成复杂度，面向车用动力电池应用。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=7wbDq841Auk"
-  },
-  {
-    "id": "25c1108091c5c245",
-    "title": "美国新型核反应堆或将永久取代煤炭",
-    "category": "核能",
-    "region": "海外",
-    "source": "Crumbling Capital",
-    "duration": "14:33",
-    "date": "2026-11-16",
-    "summary": "视频介绍美国新型核反应堆技术，探讨其替代燃煤发电的潜力。内容涉及反应堆设计、发电能力及与煤电的经济性对比，分析核能作为基荷电源在能源转型中的角色，面向关注先进核能技术路线的从业者。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=hXUuiNufthk"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-12T11:58:57' }
+export const generatedMeta = { updatedAt: '2026-12-13T09:46:49' }
