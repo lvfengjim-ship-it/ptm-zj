@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-13T09:46:49
+// 生成时间: 2026-12-14T10:14:06
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "407658c6cffc2162",
+    "title": "风力涡轮机叶片材料是如何制造的 | 教育视频",
+    "category": "风电",
+    "region": "海外",
+    "source": "DTU Wind and Energy Systems",
+    "duration": "4:03",
+    "date": "2026-12-14",
+    "summary": "丹麦技术大学风能与能源系统系讲解风机叶片材料制造流程，涵盖玻璃纤维与碳纤维增强复合材料选型、树脂灌注成型及层压固化工艺，并说明材料性能对叶片结构强度与耐久性的影响。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=CCME0_FjHCo"
+  },
   {
     "id": "11cd6f047f02811d",
     "title": "FSSA网络研讨会：NFPA 855固定式储能系统安装标准（2023年4月）",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "该视频展示125 kWh储能系统在喷淋条件下的安全测试，系统采用LNO/LMO电池体系。测试验证喷淋对热失控传播的抑制效果，为储能消防设计与电池选型提供参考。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=aspF-GFOqHo"
-  },
-  {
-    "id": "b2525d63c7ff1f18",
-    "title": "如何制造固态电池——诚实真相（成本、安全与工厂方法）",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "EV Battery Guide",
-    "duration": "2:38",
-    "date": "2026-11-20",
-    "summary": "视频从工厂制造视角拆解固态电池：对比硫化物、氧化物、聚合物路线的工艺难点，分析材料成本、界面阻抗与安全边界，并说明量产所需的干法电极、叠片与封装方法。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=ASLm2MKkIOY"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-13T09:46:49' }
+export const generatedMeta = { updatedAt: '2026-12-14T10:14:06' }
