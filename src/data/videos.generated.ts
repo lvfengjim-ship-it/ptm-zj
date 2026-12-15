@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-14T10:14:06
+// 生成时间: 2026-12-15T16:14:37
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "d33b4c368b1d72f3",
+    "title": "中国为3万余片退役风电叶片找到新用途",
+    "category": "风电",
+    "region": "海外",
+    "source": "ShanghaiEye魔都眼",
+    "duration": "1:39",
+    "date": "2026-12-15",
+    "summary": "中国探索退役风电叶片资源化利用，将玻璃纤维复合材料叶片加工为建材、市政设施等产品，缓解填埋压力，为风电全生命周期回收提供工程化路径。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=OlY3mV43u7Y"
+  },
   {
     "id": "407658c6cffc2162",
     "title": "风力涡轮机叶片材料是如何制造的 | 教育视频",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频介绍美国固态电池产业复兴计划，聚焦硫化物等固态电解质路线，通过材料突破与本土供应链建设，提升能量密度与安全性，降低对海外锂电依赖，重塑全球动力电池竞争格局。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=FHc1HenZof8"
-  },
-  {
-    "id": "2b1abaf298cb36cd",
-    "title": "由LNO/LMO电池构成的125 kWh储能系统的喷淋测试",
-    "category": "储能",
-    "region": "海外",
-    "source": "FM",
-    "duration": "6:00",
-    "date": "2026-11-21",
-    "summary": "该视频展示125 kWh储能系统在喷淋条件下的安全测试，系统采用LNO/LMO电池体系。测试验证喷淋对热失控传播的抑制效果，为储能消防设计与电池选型提供参考。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=aspF-GFOqHo"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-14T10:14:06' }
+export const generatedMeta = { updatedAt: '2026-12-15T16:14:37' }
