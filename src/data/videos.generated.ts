@@ -1,8 +1,32 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-15T16:14:37
+// 生成时间: 2026-12-16T09:58:41
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "2546bffd77b9a651",
+    "title": "潜艇核动力 | 核反应堆工程原理与工作方式",
+    "category": "核能",
+    "region": "海外",
+    "source": "SYG DESIGNWORKS",
+    "duration": "21:28",
+    "date": "2026-12-16",
+    "summary": "视频解析潜艇核动力系统，重点阐述压水堆核反应堆的工作原理、一回路与二回路热量传递机制，以及反应堆如何为潜艇提供持续动力与电力。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=DkDGFpn_iT0"
+  },
+  {
+    "id": "a49986a31ae9d915",
+    "title": "电池储能消防系统｜储能柜气溶胶灭火防护",
+    "category": "储能",
+    "region": "海外",
+    "source": "CHNYEA TEC",
+    "duration": "1:07",
+    "date": "2026-12-16",
+    "summary": "介绍储能柜气溶胶灭火系统：通过探测触发气溶胶发生剂释放灭火微粒，抑制电池热失控火灾，适用于集装箱式储能舱的火灾防护。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=xxaxFOc_yFw"
+  },
   {
     "id": "d33b4c368b1d72f3",
     "title": "中国为3万余片退役风电叶片找到新用途",
@@ -338,31 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "本视频演示钙钛矿太阳能电池载流子选择性层的制备流程，重点讲解该功能层的材料配制与成膜工艺要点，帮助从业者理解其在器件中提取与传输载流子、抑制复合的关键作用。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=rLDm4dkS888"
-  },
-  {
-    "id": "3af84588d96ea691",
-    "title": "核废料可再利用，为何我们尚未行动？",
-    "category": "核能",
-    "region": "海外",
-    "source": "行业媒体",
-    "duration": "15:25",
-    "date": "2026-11-23",
-    "summary": "视频探讨核废料后处理与再循环技术，重点分析乏燃料中可回收的铀钚资源，以及法国等国家已实现的闭式燃料循环实践，并讨论扩散风险、经济性与政策障碍等制约因素。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=hiAsmUjSmdI"
-  },
-  {
-    "id": "9f97e3708f551091",
-    "title": "固态电池或让美国重返电池竞赛——计划如下",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "The Electric Viking",
-    "duration": "4:00",
-    "date": "2026-11-22",
-    "summary": "视频介绍美国固态电池产业复兴计划，聚焦硫化物等固态电解质路线，通过材料突破与本土供应链建设，提升能量密度与安全性，降低对海外锂电依赖，重塑全球动力电池竞争格局。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=FHc1HenZof8"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-15T16:14:37' }
+export const generatedMeta = { updatedAt: '2026-12-16T09:58:41' }
