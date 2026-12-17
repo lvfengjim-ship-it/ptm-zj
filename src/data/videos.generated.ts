@@ -1,8 +1,32 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-16T09:58:41
+// 生成时间: 2026-12-17T02:49:45
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "f462b27848e5fba0",
+    "title": "20. 核能如何工作",
+    "category": "核能",
+    "region": "海外",
+    "source": "MIT OpenCourseWare",
+    "duration": "51:05",
+    "date": "2026-12-17",
+    "summary": "MIT公开课讲解核能发电原理，涵盖核裂变链式反应、反应堆堆芯与冷却系统、蒸汽轮机能量转换，以及控制棒与慢化剂的安全调控机制。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=RW2DPHAoXiQ"
+  },
+  {
+    "id": "06b56b826d5e5947",
+    "title": "为什么紧凑型钙钛矿产品仅留0.5–1.5毫米用于封装，以及需要什么材料……",
+    "category": "光伏",
+    "region": "海外",
+    "source": "TechBlick",
+    "duration": "1:51",
+    "date": "2026-12-17",
+    "summary": "TechBlick探讨紧凑型钙钛矿光伏组件的封装难题：边缘仅留0.5–1.5毫米封装空间，需兼顾水氧阻隔、机械保护与低热预算，对封装材料致密性、低温固化及界面粘接提出更高要求。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=sD77vCXg3dA"
+  },
   {
     "id": "2546bffd77b9a651",
     "title": "潜艇核动力 | 核反应堆工程原理与工作方式",
@@ -338,31 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "介绍金属氢化物固态储氢原理：氢气与金属反应生成氢化物实现低压高密度储存，加热可逆释放，安全性优于高压气态储氢，适用于固定式及特种场景。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=U5SPRNd7x30"
-  },
-  {
-    "id": "6ffb611be4e5493c",
-    "title": "一场安静的太阳能革命：钙钛矿走向商业化——硅为何该担忧",
-    "category": "光伏",
-    "region": "海外",
-    "source": "The Forge Empire",
-    "duration": "17:24",
-    "date": "2026-11-24",
-    "summary": "视频探讨钙钛矿光伏从实验室走向量产商业化的进展，分析其在效率、成本与叠层应用上对晶硅路线的潜在冲击，并讨论稳定性与规模化制造等关键瓶颈。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=aSLpLuFSiWg"
-  },
-  {
-    "id": "bb307ed13c3e8ac2",
-    "title": "如何制备钙钛矿太阳能电池：制备载流子选择性层",
-    "category": "光伏",
-    "region": "海外",
-    "source": "infinityPV",
-    "duration": "3:04",
-    "date": "2026-11-24",
-    "summary": "本视频演示钙钛矿太阳能电池载流子选择性层的制备流程，重点讲解该功能层的材料配制与成膜工艺要点，帮助从业者理解其在器件中提取与传输载流子、抑制复合的关键作用。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=rLDm4dkS888"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-16T09:58:41' }
+export const generatedMeta = { updatedAt: '2026-12-17T02:49:45' }
