@@ -1,8 +1,80 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-17T02:49:45
+// 生成时间: 2026-12-18T01:46:55
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "ace00165f9296eb1",
+    "title": "核反应堆类型全解析：压水堆、沸水堆、CANDU、小型模块化反应堆与聚变",
+    "category": "核能",
+    "region": "海外",
+    "source": "FeynBox",
+    "duration": "11:04",
+    "date": "2026-12-18",
+    "summary": "系统梳理压水堆、沸水堆、CANDU重水堆、小型模块化反应堆及聚变堆的技术原理与差异，对比冷却剂、慢化剂、燃料循环及安全特性，为核能技术选型提供参考。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=Q1EcADb7uo8"
+  },
+  {
+    "id": "9ece670fa7572233",
+    "title": "核电站如何发电——从裂变到电网",
+    "category": "核能",
+    "region": "海外",
+    "source": "Inside Engineering",
+    "duration": "15:13",
+    "date": "2026-12-18",
+    "summary": "视频解析核电站发电全流程：核裂变释放热能，经一回路高压水传递至蒸汽发生器，产生蒸汽驱动汽轮机发电，再经变压器升压并入电网，并简述安全壳与冷却系统作用。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=90yhBvh5HYc"
+  },
+  {
+    "id": "a8de8f99b92f3466",
+    "title": "16. 核反应堆的建造与运行",
+    "category": "核能",
+    "region": "海外",
+    "source": "MIT OpenCourseWare",
+    "duration": "45:59",
+    "date": "2026-12-18",
+    "summary": "MIT课程讲解核反应堆从设计建造到运行的关键环节，涵盖堆型选择、安全壳与压力容器施工、燃料装载、启动调试及运行控制，并强调安全系统与监管要求。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=qHPp458m1cs"
+  },
+  {
+    "id": "6dc253fa2e4f5a80",
+    "title": "核反应堆如何发电——从铀到电网",
+    "category": "核能",
+    "region": "海外",
+    "source": "Engineering Vision",
+    "duration": "11:01",
+    "date": "2026-12-18",
+    "summary": "视频解析核反应堆发电全流程：铀燃料经裂变释放热能，通过一回路冷却剂传递至蒸汽发生器，产生高压蒸汽驱动汽轮机发电，最终经变压器并入电网，涵盖反应堆类型与能量转换关键环节。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=tNgIGSfJzQg"
+  },
+  {
+    "id": "97b4bd69053348f4",
+    "title": "Eversolar® 下一代太阳能封装 | 面向钙钛矿、OPV及DSSC的UV固化解决方案",
+    "category": "光伏",
+    "region": "海外",
+    "source": "EVERLIGHT CHEMICAL",
+    "duration": "1:00",
+    "date": "2026-12-18",
+    "summary": "EVERLIGHT CHEMICAL推出Eversolar®下一代光伏封装材料，采用UV固化技术，专为钙钛矿、有机光伏（OPV）及染料敏化太阳能电池（DSSC）设计，旨在提升封装效率与组件稳定性。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=FpQrqwNa2BQ"
+  },
+  {
+    "id": "ed07f486ba6da817",
+    "title": "为什么封装成本是柔性钙钛矿的阻碍，以及组件成本目标必须达到多少",
+    "category": "光伏",
+    "region": "海外",
+    "source": "TechBlick",
+    "duration": "1:01",
+    "date": "2026-12-18",
+    "summary": "TechBlick 视频探讨柔性钙钛矿光伏的封装成本瓶颈：柔性衬底与阻隔膜、边缘密封及低温工艺推高封装占比，并讨论组件成本目标需达到的水平。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=znV7dRk2S8I"
+  },
   {
     "id": "f462b27848e5fba0",
     "title": "20. 核能如何工作",
@@ -290,79 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频围绕锂离子电池从生产、使用到回收的全生命周期，介绍各阶段火灾风险特征与防护策略，重点讲解专用灭火剂及抑制热失控的技术方案，为电池制造与储能场景的防火设计提供参考。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=6UqheiPg1lU"
-  },
-  {
-    "id": "1e81e50585f13ce6",
-    "title": "耐用的钙钛矿太阳能电池 | 太阳能效率、稳定性与下一代能源 | Uplatz",
-    "category": "光伏",
-    "region": "海外",
-    "source": "Uplatz",
-    "duration": "7:38",
-    "date": "2026-11-27",
-    "summary": "视频介绍钙钛矿太阳能电池的效率提升与长期稳定性问题，讨论材料与器件层面的耐久性改进策略，并展望其作为下一代光伏技术的商业化前景。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=olyvYiSWfvI"
-  },
-  {
-    "id": "f1130acb1fe9c118",
-    "title": "原子能：核电站的技术、安全与可持续性",
-    "category": "核能",
-    "region": "海外",
-    "source": "Engineering Technology",
-    "duration": "46:41",
-    "date": "2026-11-26",
-    "summary": "视频系统介绍核电站技术原理与安全设计，涵盖反应堆类型、多重安全屏障及废物管理，并讨论核能低碳属性与长期可持续性，面向工程技术人员梳理关键要点。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=h3jvQ5aWu2o"
-  },
-  {
-    "id": "2de956a9c4088922",
-    "title": "核电站安全系统",
-    "category": "核能",
-    "region": "海外",
-    "source": "Canadian Nuclear Safety Commission - CNSC",
-    "duration": "11:36",
-    "date": "2026-11-26",
-    "summary": "加拿大核安全委员会介绍核电站多层安全系统，涵盖反应堆停堆、应急堆芯冷却及安全壳隔离等关键功能，强调纵深防御设计理念与独立冗余配置对事故预防和缓解的作用。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=yx_XoqXNtRM"
-  },
-  {
-    "id": "8c08aed47fffac9e",
-    "title": "KiddeFenwal电池储能系统消防解决方案",
-    "category": "储能",
-    "region": "海外",
-    "source": "KiddeFenwal",
-    "duration": "2:01",
-    "date": "2026-11-26",
-    "summary": "KiddeFenwal介绍面向电池储能系统的消防保护方案，涵盖火灾探测、预警与灭火技术，针对锂电池热失控风险提供系统化防护，适用于储能电站安全设计参考。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=nVzmZedx1Ro"
-  },
-  {
-    "id": "f2f02d07fa75f556",
-    "title": "皮夸核电站：有机反应堆为何失败",
-    "category": "核能",
-    "region": "海外",
-    "source": "The Innovation Attorney",
-    "duration": "51:05",
-    "date": "2026-11-25",
-    "summary": "回顾美国皮夸核电站有机慢化反应堆的运行与失败原因，重点分析有机冷却剂在辐照下的分解、沉积与维护难题，为新型反应堆冷却剂选型提供历史借鉴。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=Ba1KxmXvros"
-  },
-  {
-    "id": "eec3ee3e3879decf",
-    "title": "金属氢化物如何实现安全储氢？",
-    "category": "氢能",
-    "region": "海外",
-    "source": "GRZ Technologies",
-    "duration": "4:48",
-    "date": "2026-11-24",
-    "summary": "介绍金属氢化物固态储氢原理：氢气与金属反应生成氢化物实现低压高密度储存，加热可逆释放，安全性优于高压气态储氢，适用于固定式及特种场景。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=U5SPRNd7x30"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-17T02:49:45' }
+export const generatedMeta = { updatedAt: '2026-12-18T01:46:55' }
