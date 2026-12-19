@@ -1,8 +1,44 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-18T01:46:55
+// 生成时间: 2026-12-19T01:41:39
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "e1705f38feb33da6",
+    "title": "核能糟糕的3个原因！2/3",
+    "category": "核能",
+    "region": "海外",
+    "source": "Kurzgesagt – In a Nutshell",
+    "duration": "3:36",
+    "date": "2026-12-19",
+    "summary": "视频探讨核能弊端，本集聚焦核废料处理与核事故风险，分析放射性废物长期处置难题及重大事故的潜在后果，为评估核能安全性提供技术视角。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=HEYbgyL5n1g"
+  },
+  {
+    "id": "01f84eb7ba12cbfe",
+    "title": "加拿大如何悄然建成全球首座第四代核反应堆",
+    "category": "核能",
+    "region": "海外",
+    "source": "Talking About Future Canada",
+    "duration": "15:53",
+    "date": "2026-12-19",
+    "summary": "视频介绍加拿大在第四代核反应堆领域的进展，重点涉及小型模块化反应堆技术路线、燃料与冷却方案选择，以及从设计到建设的工程化路径，反映其核能产业布局。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=X61JhsZFFyg"
+  },
+  {
+    "id": "c20a2ddc7ed86316",
+    "title": "小型模块化反应堆解析——核能的未来？",
+    "category": "核能",
+    "region": "海外",
+    "source": "Undecided with Matt Ferrell",
+    "duration": "13:07",
+    "date": "2026-12-19",
+    "summary": "视频解析小型模块化反应堆（SMR）的技术路线与工程特点，对比传统大型核电在模块化制造、被动安全、选址灵活性和建设周期上的优势，并讨论成本、监管与商业化落地挑战。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=cbrT3m89Y3M"
+  },
   {
     "id": "ace00165f9296eb1",
     "title": "核反应堆类型全解析：压水堆、沸水堆、CANDU、小型模块化反应堆与聚变",
@@ -326,43 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频梳理复合材料风电叶片的技术演进，重点介绍玻璃纤维与碳纤维在叶片中的应用，以及铺层设计、真空灌注和结构优化如何推动叶片向更长、更轻、更强发展，并提升疲劳寿命与发电效率。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=UyoiVxj9gcI"
-  },
-  {
-    "id": "b96c82ba1327c985",
-    "title": "电池储能系统（BESS）消防安全、有毒气体与噪声问答",
-    "category": "储能",
-    "region": "海外",
-    "source": "EticaAG",
-    "duration": "4:43",
-    "date": "2026-11-30",
-    "summary": "EticaAG 以问答形式讨论电池储能系统（BESS）的消防安全、有毒气体释放与噪声问题，涉及热失控风险、气体监测与噪声控制等要点，面向储能项目安全设计与运维。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=ftIhCNPR0_8"
-  },
-  {
-    "id": "d503d598b0aefa14",
-    "title": "固态电池被抢先达到500 Wh/kg，揭秘实现路径",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "The Electric Viking",
-    "duration": "4:30",
-    "date": "2026-11-30",
-    "summary": "该视频讨论某技术路线在固态电池之前实现500 Wh/kg能量密度，分析其材料体系与工程化路径，对比固态电池进展，指出对高比能动力电池竞争格局的影响。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=53GIoFkHnww"
-  },
-  {
-    "id": "d89c0d4de46b5553",
-    "title": "锂离子电池全生命周期的防火保护",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "Hazard Control Technologies",
-    "duration": "55:21",
-    "date": "2026-11-29",
-    "summary": "视频围绕锂离子电池从生产、使用到回收的全生命周期，介绍各阶段火灾风险特征与防护策略，重点讲解专用灭火剂及抑制热失控的技术方案，为电池制造与储能场景的防火设计提供参考。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=6UqheiPg1lU"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-18T01:46:55' }
+export const generatedMeta = { updatedAt: '2026-12-19T01:41:39' }
