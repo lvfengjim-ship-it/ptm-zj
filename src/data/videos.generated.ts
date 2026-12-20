@@ -1,8 +1,32 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-19T01:41:39
+// 生成时间: 2026-12-20T01:26:58
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "9fe15de667c4d4dd",
+    "title": "钙钛矿太阳能电池板现已在美国制造，这会带来哪些变化",
+    "category": "光伏",
+    "region": "海外",
+    "source": "MegaScale Files",
+    "duration": "29:50",
+    "date": "2026-12-20",
+    "summary": "美国本土启动钙钛矿光伏组件量产，重点在薄膜沉积与封装工艺的规模化落地。相比晶硅，钙钛矿具备更低能耗与柔性潜力，但稳定性与铅管控仍是产业化关键，本土产能将缩短供应链并影响成本结构。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=_BUxrUCbB_I"
+  },
+  {
+    "id": "b54c0cbfe2fb57e0",
+    "title": "钙钛矿太阳能规模化：低温卷对卷封装 | PERSEUS项目",
+    "category": "光伏",
+    "region": "海外",
+    "source": "PERSEUS project",
+    "duration": "2:33",
+    "date": "2026-12-20",
+    "summary": "PERSEUS项目展示钙钛矿光伏组件的低温卷对卷封装工艺，通过降低封装温度与连续化生产，提升组件稳定性并推动规模化制造，为钙钛矿商业化提供关键封装方案。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=UXcspozrOrY"
+  },
   {
     "id": "e1705f38feb33da6",
     "title": "核能糟糕的3个原因！2/3",
@@ -338,31 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频探讨钍基核反应堆技术路线，分析其燃料成本与运行经济性，讨论是否具备低于煤炭发电成本的潜力，并涉及钍燃料循环与反应堆设计要点。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=f-0Vs3D2a9g"
-  },
-  {
-    "id": "a9435d1354d8d711",
-    "title": "固态电池技术详解｜工作原理",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "WHEELSPIN",
-    "duration": "1:45",
-    "date": "2026-12-04",
-    "summary": "视频系统讲解固态电池工作原理，以固态电解质替代液态电解液，解析离子传导机制、材料体系与界面接触等关键技术要点，并对比传统锂离子电池在能量密度与安全性上的差异。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=NLRidHrwVCw"
-  },
-  {
-    "id": "255770aa660fa7df",
-    "title": "更轻、更长、更强：复合材料风电叶片的发展历程",
-    "category": "风电",
-    "region": "海外",
-    "source": "MetaT",
-    "duration": "7:59",
-    "date": "2026-12-03",
-    "summary": "视频梳理复合材料风电叶片的技术演进，重点介绍玻璃纤维与碳纤维在叶片中的应用，以及铺层设计、真空灌注和结构优化如何推动叶片向更长、更轻、更强发展，并提升疲劳寿命与发电效率。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=UyoiVxj9gcI"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-19T01:41:39' }
+export const generatedMeta = { updatedAt: '2026-12-20T01:26:58' }
