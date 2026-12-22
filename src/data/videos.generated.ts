@@ -1,8 +1,56 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-21T01:33:55
+// 生成时间: 2026-12-22T03:31:00
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "a65f788b44b0e970",
+    "title": "李秀特殊化学股价展望：硫化锂量产与全固态电池市场的变量",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "주식 아카이브",
+    "duration": "4:04",
+    "date": "2026-12-22",
+    "summary": "视频分析李秀特殊化学的股价前景，重点讨论硫化锂量产进展及其对全固态电池市场的影响。硫化锂是硫化物固态电解质关键原料，其量产能力与成本控制将直接影响全固态电池商业化节奏，是产业链重要变量。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=VpQT3zU34H4"
+  },
+  {
+    "id": "d32debc91d580bff",
+    "title": "奇瑞全新1500公里续航固态电池或撼动比亚迪、特斯拉与丰田",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "Fresh Discovery",
+    "duration": "31:08",
+    "date": "2026-12-22",
+    "summary": "奇瑞发布全新固态电池，宣称续航达1500公里，能量密度与安全性显著提升，或对比亚迪、特斯拉及丰田形成竞争压力，推动动力电池技术迭代。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=94bbKtjKPYQ"
+  },
+  {
+    "id": "3f9ee79808f48bcd",
+    "title": "斯坦福能源研讨会 | 变革性固态电池技术",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "Stanford ENERGY",
+    "duration": "53:33",
+    "date": "2026-12-22",
+    "summary": "斯坦福能源研讨会介绍固态电池技术进展，重点讨论固态电解质替代液态电解液以提升能量密度与安全性，并分析界面阻抗、材料兼容性及规模化制造等关键工程挑战。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=mJ1GSbg9FLA"
+  },
+  {
+    "id": "b5d5c11135cb0fc2",
+    "title": "钠离子固态电池何时到来，以及为何它们胜过锂电",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "The Electric Viking",
+    "duration": "8:17",
+    "date": "2026-12-22",
+    "summary": "视频分析钠离子固态电池的量产时间表与技术优势，重点讨论钠资源丰富、成本低、热稳定性好及固态电解质安全性，并对比锂电在能量密度与产业链成熟度上的差距。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=ANwPTzAQnh8"
+  },
   {
     "id": "9fe15de667c4d4dd",
     "title": "钙钛矿太阳能电池板现已在美国制造，这会带来哪些变化",
@@ -314,55 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "系统梳理电池储能系统的相关规范与标准，重点讨论安全要求与风险管控，涵盖设计、安装及运维环节的合规要点，为储能项目从业者提供标准参考。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=aOjpt0o-fH0"
-  },
-  {
-    "id": "e6db8eab28560415",
-    "title": "为什么固态电池仍未装进你的电动车——以及一家试图解决这一问题的美国初创公司",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "The Electric Viking",
-    "duration": "3:56",
-    "date": "2026-12-07",
-    "summary": "视频探讨固态电池迟迟未大规模装车的技术瓶颈，包括界面阻抗、循环寿命与量产工艺难题，并介绍一家美国初创公司针对上述问题提出的材料与制造方案，评估其商业化前景。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=8g3F1tLE-WA"
-  },
-  {
-    "id": "4a7a4d42d5b0f420",
-    "title": "锂离子电池火灾3秒内扑灭",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "CellBlock FCS",
-    "duration": "0:55",
-    "date": "2026-12-06",
-    "summary": "CellBlock FCS展示锂离子电池火灾抑制方案，可在3秒内快速扑灭电池热失控引发的火灾，面向动力电池及储能场景的安全防护需求，强调快速响应与抑制效果。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=zMdUk9XxCW4"
-  },
-  {
-    "id": "5d9917f0f7d33ad6",
-    "title": "面向规范官员的电池储能培训 06.18.26",
-    "category": "储能",
-    "region": "海外",
-    "source": "NYSERDA",
-    "duration": "122:12",
-    "date": "2026-12-06",
-    "summary": "纽约州能源研究与发展局面向建筑与消防规范官员开展电池储能系统培训，内容涵盖电化学储能技术基础、系统构成、并网与安装要求及安全规范，帮助监管人员理解储能项目的审查要点与合规流程。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=tnAqv6QlEK4"
-  },
-  {
-    "id": "8bc00c4c732795fb",
-    "title": "这种钍基核反应堆运行成本可能低于煤炭？",
-    "category": "核能",
-    "region": "海外",
-    "source": "Dr Ben Miles",
-    "duration": "28:27",
-    "date": "2026-12-05",
-    "summary": "视频探讨钍基核反应堆技术路线，分析其燃料成本与运行经济性，讨论是否具备低于煤炭发电成本的潜力，并涉及钍燃料循环与反应堆设计要点。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=f-0Vs3D2a9g"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-21T01:33:55' }
+export const generatedMeta = { updatedAt: '2026-12-22T03:31:00' }
