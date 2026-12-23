@@ -1,8 +1,44 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-22T03:31:00
+// 生成时间: 2026-12-23T02:56:24
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "3420ee1cb0dbcb19",
+    "title": "HALEU：美国正竞相制造的新型核燃料",
+    "category": "核能",
+    "region": "海外",
+    "source": "Machine Decoded",
+    "duration": "19:33",
+    "date": "2026-12-23",
+    "summary": "视频介绍高丰度低浓铀（HALEU）作为先进核反应堆燃料的技术特点，其铀-235丰度达5%-20%，可提升反应堆效率与燃料利用率，并分析美国在HALEU供应链上的制造竞赛与产业布局。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=oEni2D8JoWI"
+  },
+  {
+    "id": "dbb9fa6c366e1519",
+    "title": "加拿大新型反应堆正将300万束核废料转化为燃料",
+    "category": "核能",
+    "region": "海外",
+    "source": "Canada Now",
+    "duration": "18:48",
+    "date": "2026-12-23",
+    "summary": "加拿大新型反应堆技术可将约300万束乏燃料中的可裂变物质回收再利用，实现核废料减容与燃料循环，降低长期处置压力，提升铀资源利用率，为先进核能商业化提供路径。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=0JD0VGse6RI"
+  },
+  {
+    "id": "ea3430ac6601b38d",
+    "title": "应用型BESS安全——第1部分：NFPA 855与UL 9540A（Benjamin Gaudet，UL Solutions）",
+    "category": "储能",
+    "region": "海外",
+    "source": "BatterySafetyChannel",
+    "duration": "55:50",
+    "date": "2026-12-23",
+    "summary": "UL Solutions专家解读NFPA 855与UL 9540A在电池储能系统安全中的应用，涵盖标准要求、热失控测试方法及合规要点，为储能系统设计与安全评估提供指导。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=Y0IE4OeMPYs"
+  },
   {
     "id": "a65f788b44b0e970",
     "title": "李秀特殊化学股价展望：硫化锂量产与全固态电池市场的变量",
@@ -326,43 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "天合储能发布大规模火灾测试视频，展示其储能系统在整柜级火烧条件下的安全表现，验证热失控防护与防火隔离设计，为储能电站安全合规提供实测依据。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=j_vw-rKLEFI"
-  },
-  {
-    "id": "42d612a8f22c7b37",
-    "title": "20米风电叶片半壳：仅4.7%碳纤维+25米轨道AFP-X与芯材拾放（AddPly）",
-    "category": "风电",
-    "region": "海外",
-    "source": "ADDCOMPOSITES",
-    "duration": "2:06",
-    "date": "2026-12-09",
-    "summary": "展示20米风电叶片半壳制造：碳纤维用量仅4.7%，采用25米轨道AFP-X自动铺放及AddPly芯材拾放工艺，体现大型叶片低成本的自动化成型方案。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=smu36a-SZuI"
-  },
-  {
-    "id": "0384629e509fcd26",
-    "title": "350 Wh/kg固态电池将用于续航1010公里电动轿车——何时到来？",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "The Electric Viking",
-    "duration": "4:36",
-    "date": "2026-12-09",
-    "summary": "视频讨论350 Wh/kg固态电池搭载于续航1010公里电动轿车的进展，分析其能量密度优势、量产时间表及对电动车续航的潜在影响。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=eYsAc-CoTdo"
-  },
-  {
-    "id": "ec6de97e8f600fbe",
-    "title": "电池储能系统：规范、标准、安全与风险",
-    "category": "储能",
-    "region": "海外",
-    "source": "Sustainable Energy Action Committee",
-    "duration": "227:23",
-    "date": "2026-12-08",
-    "summary": "系统梳理电池储能系统的相关规范与标准，重点讨论安全要求与风险管控，涵盖设计、安装及运维环节的合规要点，为储能项目从业者提供标准参考。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=aOjpt0o-fH0"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-22T03:31:00' }
+export const generatedMeta = { updatedAt: '2026-12-23T02:56:24' }
