@@ -33,14 +33,31 @@ export default function About() {
             <SectionTitle en="ABOUT PTM" title="公司介绍" />
             <p className="mt-6 leading-relaxed text-ink-gray">
               彭田新材料（镇江）有限公司是一家专注于高性能新材料研发、生产和销售的创新型企业，
-              产品涵盖自动化生产设备、核电防火材料、核电辐射隔离套管、核电吸酸枕等，
-              为核电、石油、化工、电力、铁路、高层建筑、造船工业等重大领域提供产品解决方案。
+              产品包括自动化生产设备、核电防火材料、核电吸酸枕等，
+              致力于为核电、石油、化工、电力、铁路、高层建筑、造船工业等重大领域提供产品解决方案。
             </p>
             <p className="mt-4 leading-relaxed text-ink-gray">
-              公司与江苏科技大学科研团队深度合作，共建联合实验室与产学研研发平台，
+              公司与江苏科技大学科研团队深度合作，共建实验室，
               持续推动新产品和新技术的产业化落地，已申请多项国内外专利，
               技术覆盖硅酮防火材料、纳米复合材料等前沿领域。
             </p>
+
+            <div className="mt-8 grid gap-4 sm:grid-cols-2">
+              <div className="rounded-xl border border-ptm/25 bg-ptm-light p-5">
+                <p className="text-sm font-semibold text-ptm">企业安全方针</p>
+                <p className="mt-2 text-sm leading-relaxed text-ink-gray">
+                  提升核安全文化，筑牢核电屏障，高性能新材料守护重大工程安全。
+                </p>
+              </div>
+              <div className="rounded-xl border border-neutral-200 bg-[#F7F6F4] p-5">
+                <p className="text-sm font-semibold text-ink">四凡事原则</p>
+                <p className="mt-2 text-sm leading-relaxed text-ink-gray">
+                  凡事有章可循 · 凡事有人负责
+                  <br />
+                  凡事有人监督 · 凡事有据可查
+                </p>
+              </div>
+            </div>
 
             <div className="mt-8 rounded-xl border border-neutral-200 bg-[#F7F6F4] p-6">
               <p className="text-sm font-semibold text-ink">核心产品线</p>

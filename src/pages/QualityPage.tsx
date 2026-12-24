@@ -22,7 +22,7 @@ export default function QualityPage() {
                 <h2 className="font-semibold text-ink">ISO 国际管理体系</h2>
               </div>
               <div className="mt-4 space-y-3">
-                {['ISO 9001 质量管理体系', 'ISO 45001 职业健康安全管理体系', 'ISO 14001 环境管理体系'].map((t) => (
+                {['ISO 9001:2015 / GB/T 19001-2016 质量管理体系', 'ISO 45001:2018 / GB/T 45001-2020 职业健康安全管理体系', 'ISO 14001:2015 / GB/T 24001-2016 环境管理体系'].map((t) => (
                   <div key={t} className="flex items-center gap-3 rounded-lg bg-[#F7F6F4] px-4 py-3 ring-1 ring-neutral-200">
                     <span className="h-2 w-2 shrink-0 rounded-full bg-ptm" />
                     <span className="text-sm font-medium text-ink">{t}</span>

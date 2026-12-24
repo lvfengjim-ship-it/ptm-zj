@@ -10,7 +10,7 @@ const qualityItems = [
   {
     icon: Award,
     title: '质量管理体系',
-    points: ['ISO 9001 质量管理体系', 'ISO 45001 职业健康安全管理体系', 'ISO 14001 环境管理体系'],
+    points: ['ISO 9001:2015 / GB/T 19001-2016 质量管理体系', 'ISO 45001:2018 / GB/T 45001-2020 职业健康安全管理体系', 'ISO 14001:2015 / GB/T 24001-2016 环境管理体系'],
   },
   {
     icon: FlaskConical,

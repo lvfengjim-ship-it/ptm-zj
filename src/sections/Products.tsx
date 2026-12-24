@@ -193,9 +193,9 @@ export function ScanPanel() {
     <Panel>
       <div className="grid gap-8 lg:grid-cols-2">
         <div>
-          <h3 className="text-xl font-bold text-ink">自动化设备</h3>
+          <h3 className="text-xl font-bold text-ink">大宗物资自动盘点系统</h3>
           <p className="mt-3 text-sm leading-relaxed text-ink-gray">
-            核心产品为大宗物资自动盘点系统：面向智能盘库、智能天车、无人货场、智慧矿山等领域的大场景智能视觉需求，
+            围绕智能盘库、智能天车、无人货场、智慧矿山等领域的大场景智能视觉需求，
             自研激光雷达扫描仪硬件与配套软件体系。
           </p>
           <div className="mt-5 space-y-3">
@@ -210,20 +210,25 @@ export function ScanPanel() {
               </div>
             ))}
           </div>
+
+          <div className="mt-5 rounded-xl border border-neutral-200 bg-[#F7F6F4] p-5">
+            <p className="text-sm font-semibold text-ink">{scanSystem.removalTool.title}</p>
+            <p className="mt-2 text-sm leading-relaxed text-ink-gray">{scanSystem.removalTool.desc}</p>
+          </div>
         </div>
         <div className="rounded-xl border border-neutral-200 bg-[#F7F6F4] p-6">
           <p className="text-sm font-semibold text-ink">典型应用案例</p>
-          <div className="mt-4 grid grid-cols-2 gap-3">
-            {scanSystem.cases.map((c) => (
-              <div key={c} className="flex items-center gap-2 rounded-lg bg-white px-3.5 py-3 text-sm text-ink-gray ring-1 ring-neutral-200">
-                <Radar className="h-4 w-4 shrink-0 text-ptm" />
-                {c}
+          <div className="mt-4 space-y-2.5">
+            {scanSystem.caseDetails.map((c) => (
+              <div key={c.name} className="rounded-lg bg-white px-4 py-3 ring-1 ring-neutral-200">
+                <p className="flex items-center gap-2 text-sm font-medium text-ink">
+                  <Radar className="h-4 w-4 shrink-0 text-ptm" />
+                  {c.name}
+                </p>
+                <p className="mt-1 pl-6 text-xs leading-relaxed text-ink-light">{c.desc}</p>
               </div>
             ))}
           </div>
-          <p className="mt-5 text-xs leading-relaxed text-ink-light">
-            配套数据大屏与调度软件已在砂石搅拌站、粮仓煤仓、智慧矿山、井下火车自动装车、无人货场等场景落地。
-          </p>
         </div>
       </div>
     </Panel>
