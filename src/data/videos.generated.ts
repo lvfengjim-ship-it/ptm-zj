@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-23T02:56:24
+// 生成时间: 2026-12-24T02:55:52
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "509763f57383b8c6",
+    "title": "丰田自2014年就承诺固态电池——这次终于成真了吗？",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "The Electric Viking",
+    "duration": "8:39",
+    "date": "2026-12-24",
+    "summary": "视频梳理丰田自2014年以来多次承诺固态电池量产的时间线，分析其最新技术进展、量产计划与专利布局，并评估此次承诺的可信度及对动力电池竞争格局的影响。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=wDpL_JCjq7o"
+  },
   {
     "id": "3420ee1cb0dbcb19",
     "title": "HALEU：美国正竞相制造的新型核燃料",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频介绍废弃风电叶片回收转化为新型建筑材料的技术路径，重点展示叶片复合材料破碎、处理及再加工为建筑板材的工艺，为风电叶片退役潮提供资源化利用方案。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=ICvkumjPr8U"
-  },
-  {
-    "id": "e25768afd1b327bd",
-    "title": "天合储能大规模火灾测试",
-    "category": "储能",
-    "region": "海外",
-    "source": "Trina Storage",
-    "duration": "3:12",
-    "date": "2026-12-10",
-    "summary": "天合储能发布大规模火灾测试视频，展示其储能系统在整柜级火烧条件下的安全表现，验证热失控防护与防火隔离设计，为储能电站安全合规提供实测依据。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=j_vw-rKLEFI"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-23T02:56:24' }
+export const generatedMeta = { updatedAt: '2026-12-24T02:55:52' }
