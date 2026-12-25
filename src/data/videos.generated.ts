@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-24T02:55:52
+// 生成时间: 2026-12-25T02:46:15
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "34fd3e3cfe6d524b",
+    "title": "Morgan Advanced Materials | 商业化固态电池正极材料的机遇",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "TechBlick",
+    "duration": "5:01",
+    "date": "2026-12-25",
+    "summary": "Morgan Advanced Materials探讨商业化固态电池正极材料的技术机遇，重点分析高镍正极与固态电解质界面稳定性、离子传输优化及规模化制造挑战，为动力电池产业链提供材料端参考。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=RdB4MV_-Qa0"
+  },
   {
     "id": "509763f57383b8c6",
     "title": "丰田自2014年就承诺固态电池——这次终于成真了吗？",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "SK On发布GRIDON储能系统大规模火灾测试视频，通过整柜级燃烧验证电芯热失控蔓延抑制与消防设计有效性，展示其在电网侧储能场景的安全防护能力。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=iiMLKCty5jQ"
-  },
-  {
-    "id": "f97ab16684122ffe",
-    "title": "风力涡轮机叶片回收 | 从废弃叶片到新型建筑材料",
-    "category": "风电",
-    "region": "海外",
-    "source": "ZA ECOTECH",
-    "duration": "0:44",
-    "date": "2026-12-10",
-    "summary": "视频介绍废弃风电叶片回收转化为新型建筑材料的技术路径，重点展示叶片复合材料破碎、处理及再加工为建筑板材的工艺，为风电叶片退役潮提供资源化利用方案。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=ICvkumjPr8U"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-24T02:55:52' }
+export const generatedMeta = { updatedAt: '2026-12-25T02:46:15' }
