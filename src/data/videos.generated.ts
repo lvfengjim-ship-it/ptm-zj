@@ -1,5 +1,5 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-25T02:46:15
+// 生成时间: 2026-12-26T02:38:51
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
@@ -365,4 +365,4 @@ export const generatedVideos: TechVideo[] = [
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-25T02:46:15' }
+export const generatedMeta = { updatedAt: '2026-12-26T02:38:51' }
