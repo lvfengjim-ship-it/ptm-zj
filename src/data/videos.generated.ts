@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-27T01:55:12
+// 生成时间: 2026-12-28T02:23:42
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "80480462215ef071",
+    "title": "CHNYEA.TEC 工厂锂电池灭火系统",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "CHNYEA TEC",
+    "duration": "4:30",
+    "date": "2026-12-28",
+    "summary": "CHNYEA.TEC 工厂展示锂电池灭火系统，针对锂电热失控起火场景，通过专用灭火介质与探测联动实现快速抑制，适用于储能及动力电池应用。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=w2ko1IwZ3q8"
+  },
   {
     "id": "34fd3e3cfe6d524b",
     "title": "Morgan Advanced Materials | 商业化固态电池正极材料的机遇",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "介绍上纬SWANCOR 2503-B树脂在复合材料制造中的应用，适用于FRP及风电叶片成型，具备良好的工艺适应性与力学性能，满足大型叶片真空灌注等制造需求。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=M5PssQhmSmk"
-  },
-  {
-    "id": "40559716429c1acf",
-    "title": "大规模火灾测试：展示SK On GRIDON储能系统安全性",
-    "category": "储能",
-    "region": "海外",
-    "source": "SK On-air(온에어)",
-    "duration": "6:14",
-    "date": "2026-12-11",
-    "summary": "SK On发布GRIDON储能系统大规模火灾测试视频，通过整柜级燃烧验证电芯热失控蔓延抑制与消防设计有效性，展示其在电网侧储能场景的安全防护能力。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=iiMLKCty5jQ"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-27T01:55:12' }
+export const generatedMeta = { updatedAt: '2026-12-28T02:23:42' }
