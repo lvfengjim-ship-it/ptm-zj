@@ -1,8 +1,32 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-28T02:23:42
+// 生成时间: 2026-12-29T04:25:31
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "0bbd9140b5a2911c",
+    "title": "附加讲座2：电池化学（固态化学导论 2019）",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "MIT OpenCourseWare",
+    "duration": "49:36",
+    "date": "2026-12-29",
+    "summary": "MIT固态化学导论附加讲座，系统讲解电池化学基础，涵盖电化学原理、电极材料与离子传输机制，为理解动力电池材料设计提供理论支撑。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=uOEXP2WEo3M"
+  },
+  {
+    "id": "d1eb006cbd1aebc6",
+    "title": "下一个电池突破该往哪里找",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "Bloomberg Podcasts",
+    "duration": "38:38",
+    "date": "2026-12-29",
+    "summary": "彭博播客探讨下一代电池技术突破方向，聚焦固态电解质、硅基负极、锂金属负极及钠离子路线，分析能量密度、成本与量产瓶颈，并评估材料创新与制造工艺的产业化前景。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=oZmXZDuQz0U"
+  },
   {
     "id": "80480462215ef071",
     "title": "CHNYEA.TEC 工厂锂电池灭火系统",
@@ -338,31 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "FSSA网络研讨会解读NFPA 855固定式储能系统安装标准2023年4月版，涵盖系统布局、防火分隔、灭火与探测、通风及应急响应要求，为储能项目设计与合规提供依据。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=rlpnl8w1oDQ"
-  },
-  {
-    "id": "02c84892cb044e48",
-    "title": "以NFPA 18A为优先的锂离子电池火灾防护",
-    "category": "动力电池",
-    "region": "海外",
-    "source": "Hazard Control Technologies",
-    "duration": "78:44",
-    "date": "2026-12-13",
-    "summary": "视频介绍Hazard Control Technologies依据NFPA 18A标准，讲解锂离子电池火灾的防护与应急处置要点，强调采用专用灭火剂和规范流程应对热失控风险，为储能及电池设施消防设计提供参考。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=zcy2_0cYICA"
-  },
-  {
-    "id": "4c2857a44bf62ffa",
-    "title": "SWANCOR 2503-B 复合材料制造树脂 | FRP与风电叶片材料",
-    "category": "风电",
-    "region": "海外",
-    "source": "Thousands Technology Co., Ltd.",
-    "duration": "0:36",
-    "date": "2026-12-11",
-    "summary": "介绍上纬SWANCOR 2503-B树脂在复合材料制造中的应用，适用于FRP及风电叶片成型，具备良好的工艺适应性与力学性能，满足大型叶片真空灌注等制造需求。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=M5PssQhmSmk"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-28T02:23:42' }
+export const generatedMeta = { updatedAt: '2026-12-29T04:25:31' }
