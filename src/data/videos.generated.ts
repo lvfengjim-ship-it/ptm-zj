@@ -1,8 +1,44 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-30T03:00:29
+// 生成时间: 2026-12-31T03:05:49
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "cdb4b47ab91452cb",
+    "title": "新报告揭示导致APS电池爆炸致八名消防员住院的原因",
+    "category": "储能",
+    "region": "海外",
+    "source": "ABC15 Arizona",
+    "duration": "2:39",
+    "date": "2026-12-31",
+    "summary": "报告指出，亚利桑那公共服务公司电池储能站爆炸源于热失控引发的可燃气体积聚，消防员进入时发生爆燃。事件暴露了储能系统气体监测、通风及应急响应规程的不足，为行业安全设计提供警示。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=j0c_PwD3blI"
+  },
+  {
+    "id": "59c3a2cffc25615e",
+    "title": "如何防止储能电池系统热失控？CHNYEA电池储能消防防护",
+    "category": "储能",
+    "region": "海外",
+    "source": "CHNYEA TEC",
+    "duration": "0:45",
+    "date": "2026-12-31",
+    "summary": "CHNYEA介绍电池储能系统热失控防控方案，聚焦早期探测、抑制与隔离等消防防护技术要点，面向储能电站安全设计与运维人员。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=eAOGlUzDG0s"
+  },
+  {
+    "id": "5e4946e1e09b7636",
+    "title": "斯坦福大学如何攻克全固态锂硫电池——2026年12月29日",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "ENGR Guy",
+    "duration": "26:59",
+    "date": "2026-12-31",
+    "summary": "斯坦福团队针对全固态锂硫电池界面阻抗与循环稳定性难题，通过电解质界面工程与电极结构优化提升离子传输效率，为高能量密度动力电池提供新路径。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=atN1ozYmWys"
+  },
   {
     "id": "0bbd9140b5a2911c",
     "title": "附加讲座2：电池化学（固态化学导论 2019）",
@@ -326,43 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "介绍储能柜气溶胶灭火系统：通过探测触发气溶胶发生剂释放灭火微粒，抑制电池热失控火灾，适用于集装箱式储能舱的火灾防护。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=xxaxFOc_yFw"
-  },
-  {
-    "id": "d33b4c368b1d72f3",
-    "title": "中国为3万余片退役风电叶片找到新用途",
-    "category": "风电",
-    "region": "海外",
-    "source": "ShanghaiEye魔都眼",
-    "duration": "1:39",
-    "date": "2026-12-15",
-    "summary": "中国探索退役风电叶片资源化利用，将玻璃纤维复合材料叶片加工为建材、市政设施等产品，缓解填埋压力，为风电全生命周期回收提供工程化路径。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=OlY3mV43u7Y"
-  },
-  {
-    "id": "407658c6cffc2162",
-    "title": "风力涡轮机叶片材料是如何制造的 | 教育视频",
-    "category": "风电",
-    "region": "海外",
-    "source": "DTU Wind and Energy Systems",
-    "duration": "4:03",
-    "date": "2026-12-14",
-    "summary": "丹麦技术大学风能与能源系统系讲解风机叶片材料制造流程，涵盖玻璃纤维与碳纤维增强复合材料选型、树脂灌注成型及层压固化工艺，并说明材料性能对叶片结构强度与耐久性的影响。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=CCME0_FjHCo"
-  },
-  {
-    "id": "11cd6f047f02811d",
-    "title": "FSSA网络研讨会：NFPA 855固定式储能系统安装标准（2023年4月）",
-    "category": "储能",
-    "region": "海外",
-    "source": "Fire Suppression Systems Association",
-    "duration": "71:11",
-    "date": "2026-12-13",
-    "summary": "FSSA网络研讨会解读NFPA 855固定式储能系统安装标准2023年4月版，涵盖系统布局、防火分隔、灭火与探测、通风及应急响应要求，为储能项目设计与合规提供依据。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=rlpnl8w1oDQ"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-30T03:00:29' }
+export const generatedMeta = { updatedAt: '2026-12-31T03:05:49' }
