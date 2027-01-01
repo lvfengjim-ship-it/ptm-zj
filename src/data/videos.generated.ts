@@ -1,8 +1,92 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2026-12-31T03:05:49
+// 生成时间: 2027-01-01T03:15:44
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "04eca564e38f8216",
+    "title": "荷兰正在建造世界前所未见的东西",
+    "category": "储能",
+    "region": "海外",
+    "source": "Victor Lang Explains and Nordyn",
+    "duration": "29:48",
+    "date": "2027-01-01",
+    "summary": "视频介绍荷兰推进的大规模储能与电网灵活性工程，重点在于利用新型长时储能技术平抑风电光伏波动，提升电网调节能力，为高比例可再生能源并网提供示范。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=jNLelaQtQRQ"
+  },
+  {
+    "id": "78a24f21e235e58d",
+    "title": "核能发电原理",
+    "category": "核能",
+    "region": "海外",
+    "source": "Animagraffs",
+    "duration": "46:47",
+    "date": "2027-01-01",
+    "summary": "视频以动画拆解核电站核心流程：核裂变释放热量加热一回路水，经蒸汽发生器产生蒸汽驱动汽轮机发电，并介绍反应堆、冷却系统与安全屏障等关键结构。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=PRWwXeRIvoI"
+  },
+  {
+    "id": "295f2be26c941632",
+    "title": "核反应堆中的锆合金",
+    "category": "核能",
+    "region": "海外",
+    "source": "Devyn White",
+    "duration": "2:43",
+    "date": "2027-01-01",
+    "summary": "视频介绍锆合金在核反应堆中的应用，重点说明其低热中子吸收截面、耐高温高压水腐蚀及辐照稳定性，并讨论包壳管材成分优化与服役性能。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=aqxbSrIJBdM"
+  },
+  {
+    "id": "792303f6febb2397",
+    "title": "核能是未来吗？| 英国皇家学会",
+    "category": "核能",
+    "region": "海外",
+    "source": "The Royal Society",
+    "duration": "37:04",
+    "date": "2027-01-01",
+    "summary": "英国皇家学会探讨核能未来角色，涉及小型模块化反应堆、先进核燃料循环及核废料处理等关键技术，分析核能在低碳能源转型中的潜力与挑战。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=AuUFkLT4BzI"
+  },
+  {
+    "id": "5c86d5df227658b9",
+    "title": "他们如何制造能服役25年的100米风电叶片",
+    "category": "风电",
+    "region": "海外",
+    "source": "Industry Documentaries",
+    "duration": "3:25",
+    "date": "2027-01-01",
+    "summary": "纪录片展示100米级风电叶片的制造流程：玻璃纤维与碳纤维铺层、真空灌注树脂、模具固化及后处理，并说明结构设计如何应对疲劳载荷与雷击，确保25年服役寿命。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=rhenIL_F1iU"
+  },
+  {
+    "id": "8b5f17ab92eeba14",
+    "title": "电池析气检测详解：为何气体先于火灾（BESS指南）",
+    "category": "储能",
+    "region": "海外",
+    "source": "InTheBatt",
+    "duration": "5:27",
+    "date": "2027-01-01",
+    "summary": "视频解析储能电池热失控前析气机理，说明气体检测可在明火前预警，并介绍BESS中气体传感器的选型、布置与早期报警策略。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=eaHDwXrXBnQ"
+  },
+  {
+    "id": "5800ea39bd1e16d3",
+    "title": "中国刚刚将100 kWh半固态电池装车两款量产车",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "Ben Alexxander",
+    "duration": "8:39",
+    "date": "2027-01-01",
+    "summary": "视频称中国已将100 kWh半固态电池装车两款量产车型，重点讨论半固态电池的能量密度、安全性与量产落地进展，并对比全固态路线，反映半固态电池率先进入规模化装车阶段。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=YD4E96MoqIk"
+  },
   {
     "id": "cdb4b47ab91452cb",
     "title": "新报告揭示导致APS电池爆炸致八名消防员住院的原因",
@@ -278,91 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "MIT课程讲解核反应堆从设计建造到运行的关键环节，涵盖堆型选择、安全壳与压力容器施工、燃料装载、启动调试及运行控制，并强调安全系统与监管要求。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=qHPp458m1cs"
-  },
-  {
-    "id": "6dc253fa2e4f5a80",
-    "title": "核反应堆如何发电——从铀到电网",
-    "category": "核能",
-    "region": "海外",
-    "source": "Engineering Vision",
-    "duration": "11:01",
-    "date": "2026-12-18",
-    "summary": "视频解析核反应堆发电全流程：铀燃料经裂变释放热能，通过一回路冷却剂传递至蒸汽发生器，产生高压蒸汽驱动汽轮机发电，最终经变压器并入电网，涵盖反应堆类型与能量转换关键环节。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=tNgIGSfJzQg"
-  },
-  {
-    "id": "97b4bd69053348f4",
-    "title": "Eversolar® 下一代太阳能封装 | 面向钙钛矿、OPV及DSSC的UV固化解决方案",
-    "category": "光伏",
-    "region": "海外",
-    "source": "EVERLIGHT CHEMICAL",
-    "duration": "1:00",
-    "date": "2026-12-18",
-    "summary": "EVERLIGHT CHEMICAL推出Eversolar®下一代光伏封装材料，采用UV固化技术，专为钙钛矿、有机光伏（OPV）及染料敏化太阳能电池（DSSC）设计，旨在提升封装效率与组件稳定性。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=FpQrqwNa2BQ"
-  },
-  {
-    "id": "ed07f486ba6da817",
-    "title": "为什么封装成本是柔性钙钛矿的阻碍，以及组件成本目标必须达到多少",
-    "category": "光伏",
-    "region": "海外",
-    "source": "TechBlick",
-    "duration": "1:01",
-    "date": "2026-12-18",
-    "summary": "TechBlick 视频探讨柔性钙钛矿光伏的封装成本瓶颈：柔性衬底与阻隔膜、边缘密封及低温工艺推高封装占比，并讨论组件成本目标需达到的水平。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=znV7dRk2S8I"
-  },
-  {
-    "id": "f462b27848e5fba0",
-    "title": "20. 核能如何工作",
-    "category": "核能",
-    "region": "海外",
-    "source": "MIT OpenCourseWare",
-    "duration": "51:05",
-    "date": "2026-12-17",
-    "summary": "MIT公开课讲解核能发电原理，涵盖核裂变链式反应、反应堆堆芯与冷却系统、蒸汽轮机能量转换，以及控制棒与慢化剂的安全调控机制。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=RW2DPHAoXiQ"
-  },
-  {
-    "id": "06b56b826d5e5947",
-    "title": "为什么紧凑型钙钛矿产品仅留0.5–1.5毫米用于封装，以及需要什么材料……",
-    "category": "光伏",
-    "region": "海外",
-    "source": "TechBlick",
-    "duration": "1:51",
-    "date": "2026-12-17",
-    "summary": "TechBlick探讨紧凑型钙钛矿光伏组件的封装难题：边缘仅留0.5–1.5毫米封装空间，需兼顾水氧阻隔、机械保护与低热预算，对封装材料致密性、低温固化及界面粘接提出更高要求。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=sD77vCXg3dA"
-  },
-  {
-    "id": "2546bffd77b9a651",
-    "title": "潜艇核动力 | 核反应堆工程原理与工作方式",
-    "category": "核能",
-    "region": "海外",
-    "source": "SYG DESIGNWORKS",
-    "duration": "21:28",
-    "date": "2026-12-16",
-    "summary": "视频解析潜艇核动力系统，重点阐述压水堆核反应堆的工作原理、一回路与二回路热量传递机制，以及反应堆如何为潜艇提供持续动力与电力。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=DkDGFpn_iT0"
-  },
-  {
-    "id": "a49986a31ae9d915",
-    "title": "电池储能消防系统｜储能柜气溶胶灭火防护",
-    "category": "储能",
-    "region": "海外",
-    "source": "CHNYEA TEC",
-    "duration": "1:07",
-    "date": "2026-12-16",
-    "summary": "介绍储能柜气溶胶灭火系统：通过探测触发气溶胶发生剂释放灭火微粒，抑制电池热失控火灾，适用于集装箱式储能舱的火灾防护。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=xxaxFOc_yFw"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2026-12-31T03:05:49' }
+export const generatedMeta = { updatedAt: '2027-01-01T03:15:44' }
