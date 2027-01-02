@@ -1,8 +1,20 @@
 // 本文件由 AI 内容管线自动生成，请勿手工编辑。
-// 生成时间: 2027-01-01T03:15:44
+// 生成时间: 2027-01-02T02:55:56
 import type { TechVideo } from './videos'
 
 export const generatedVideos: TechVideo[] = [
+  {
+    "id": "2df34e68680309c1",
+    "title": "Donut Lab“固态”电池——新测试、CES 2027 前瞻与年度回顾",
+    "category": "动力电池",
+    "region": "海外",
+    "source": "Mike the Car Geek",
+    "duration": "19:01",
+    "date": "2027-01-02",
+    "summary": "视频回顾 Donut Lab 所谓“固态”电池的年度进展，介绍新一轮测试结果，并前瞻 CES 2027 展示计划，涉及电芯性能验证与量产准备等关键节点。",
+    "hot": false,
+    "url": "https://www.youtube.com/watch?v=l8XAWaBLGZ4"
+  },
   {
     "id": "04eca564e38f8216",
     "title": "荷兰正在建造世界前所未见的东西",
@@ -350,19 +362,7 @@ export const generatedVideos: TechVideo[] = [
     "summary": "视频解析核电站发电全流程：核裂变释放热能，经一回路高压水传递至蒸汽发生器，产生蒸汽驱动汽轮机发电，再经变压器升压并入电网，并简述安全壳与冷却系统作用。",
     "hot": false,
     "url": "https://www.youtube.com/watch?v=90yhBvh5HYc"
-  },
-  {
-    "id": "a8de8f99b92f3466",
-    "title": "16. 核反应堆的建造与运行",
-    "category": "核能",
-    "region": "海外",
-    "source": "MIT OpenCourseWare",
-    "duration": "45:59",
-    "date": "2026-12-18",
-    "summary": "MIT课程讲解核反应堆从设计建造到运行的关键环节，涵盖堆型选择、安全壳与压力容器施工、燃料装载、启动调试及运行控制，并强调安全系统与监管要求。",
-    "hot": false,
-    "url": "https://www.youtube.com/watch?v=qHPp458m1cs"
   }
 ]
 
-export const generatedMeta = { updatedAt: '2027-01-01T03:15:44' }
+export const generatedMeta = { updatedAt: '2027-01-02T02:55:56' }
